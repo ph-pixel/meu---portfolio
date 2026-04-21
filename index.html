@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio | Paulo Henrique</title>
+
+<!-- SEO básico -->
+<meta name="description" content="Portfólio de Paulo Henrique - Desenvolvedor Front-End">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<header>
+  <h1><span class="logo-icon">&lt;/&gt;</span> Paulo Henrique</h1>
+  <nav>
+    <a href="#home">Início</a>
+    <a href="#about">Sobre</a>
+    <a href="#projects">Projetos</a>
+    <a href="#contact">Contato</a>
+  </nav>
+</header>
+
+<section id="home" class="home">
+  <div class="text">
+    <h2>Olá, eu sou <span>Paulo</span></h2>
+    <p>Desenvolvedor Front-End</p>
+    <button onclick="scrollToSection('contact')">Fale comigo</button>
+  </div>
+
+  <div class="photo">
+    <img src="img/eu.jpeg" alt="Foto de Paulo Henrique">
+  </div>
+</section>
+
+<section id="about" class="hidden">
+  <h2>Sobre mim</h2>
+  <p>
+    Sou um desenvolvedor front-end focado em criar interfaces modernas, responsivas e interativas.
+    Tenho interesse em melhorar a experiência do usuário e desenvolver projetos cada vez mais profissionais.
+  </p>
+</section>
+
+<section id="projects" class="hidden">
+  <h2>Projetos</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Site de Açaí</h3>
+      <p>Site moderno para um negócio local com design atrativo e responsivo.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sistema de Login</h3>
+      <p>Sistema de autenticação com validação usando HTML, CSS e JavaScript.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="hidden">
+  <h2>Contato</h2>
+  <p>Email: paulohenrique.bnss@gmail.com</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Paulo Henrique - Todos os direitos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
